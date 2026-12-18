@@ -11,7 +11,7 @@ jobs:
   units:
     runs-on: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name != github.repository && 'ubuntu-latest' || format('runs-on={0}/runner=2cpu-linux-x64', github.run_id) }}
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
     - run: npm ci
     - run: npm test
 
@@ -19,7 +19,7 @@ jobs:
 #  test:
 #    runs-on: ubuntu-latest
 #    steps:
-#    - uses: actions/checkout@v4
+#    - uses: actions/checkout@v7
 #    - uses: ./
 #      with:
 #        milliseconds: 1000
