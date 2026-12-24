@@ -1,5 +1,7 @@
 # Monitor Github Actions by Cronitor
 
+> **Note:** Cronitor is now [Monitor.io](https://monitor.io). This action has moved to [`monitor-io/monitor-github-actions`](https://github.com/monitor-io/monitor-github-actions) ([GitHub Marketplace](https://github.com/marketplace/actions/monitor-io-for-github-actions)). Existing workflows using `cronitorio/monitor-github-actions` continue to work; new setups should use `monitor-io/monitor-github-actions@v1`.
+
 Automatically monitor Github Actions Workflows using [Cronitor.io](https://cronitor.io) and a simple Github Action. 
 
 ## Features
